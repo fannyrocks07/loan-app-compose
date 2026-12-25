@@ -6,6 +6,8 @@ Android demo of a personal loan app: identity onboarding, loan simulator, amorti
 
 > This is a demo. There is no backend, every response is simulated, and all personal data is made up. The camera is never opened and no real money or documents are involved.
 
+![Face check, home, loan simulator and amortization schedule screens](docs/screenshots.png)
+
 ## Features
 
 - **Onboarding in five steps:** phone number, SMS code, ID capture, face check and personal data
